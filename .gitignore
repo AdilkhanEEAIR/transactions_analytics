@@ -24,6 +24,12 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Data files (раскомментируй если не хочешь пушить данные)
-# data/
-# *.csv
+# Data files
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+*.db
+*.sqlite
